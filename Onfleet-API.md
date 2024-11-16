@@ -1,22 +1,29 @@
 <a href="python-scripts">Back</a>
-### Onfleet API
-Used to verify addresses and cache address information based on their validity.
-* Python Dependencies Needed
+### Description
+Used to interact with Onfleet's API for creating tasks, verifying route names, reassigning routes, and updating tasks.
+### Python Dependencies Needed
   * Requests
-* CSV Files
-  * Input filename: <code>addresses.csv</code>
+### CSV Files
+  * Input filename for option 1: <code>orders.csv</code>
     * address
     * address 2
     * city
+    * complete after
+    * complete before
+    * instructions
+    * master config
+    * order id
     * phone
+    * pick tickets
+    * po id
     * state
     * user id
     * user name
     * zip
-  * Valid address cache filename: <code>address_cache.csv</code>
+  * Output exceptions filename for option 1: <code>onfleet-exceptions-report_\<date\>.csv</code>
   * Invalid address cache filename: <code>invalid_address_cache.csv</code>
   * Invalid addresses report filename: <code>notfixed_invalid_address_report-\<date\>.csv</code>
-* Flow
+### Flow
   1. Address/user information is checked if it is contained in <code>address_cache.csv</code>
   2. Address/user information is checked if it is contained in <code>invalid_address_cache.csv</code>
   3. Address is checked through Google's Address Validator API
