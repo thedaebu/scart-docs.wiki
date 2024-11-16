@@ -1,5 +1,4 @@
 <a href="python-scripts">Back</a>
-
 ### Description
 Used to verify addresses and cache address information based on their validity.
 ### Python Dependencies Needed
