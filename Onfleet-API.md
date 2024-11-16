@@ -21,13 +21,20 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
     * user name
     * zip
   * Output exceptions filename for option 1: <code>onfleet-exceptions-report_\<date\>.csv</code>
-  * Invalid address cache filename: <code>invalid_address_cache.csv</code>
-  * Invalid addresses report filename: <code>notfixed_invalid_address_report-\<date\>.csv</code>
-### Flow
-  1. Address/user information is checked if it is contained in <code>address_cache.csv</code>
-  2. Address/user information is checked if it is contained in <code>invalid_address_cache.csv</code>
-  3. Address is checked through Google's Address Validator API
-  4. Valid address/user information is added to <code>address_cache.csv</code>
-  5. Invalid address/user information is added to <code>invalid_address_cache.csv</code>
-  6. Both caches are cleaned up in the case of duplicate user information
-  7. Address/user information that were verified to be invalid from input file are put in generated file <code>notfixed_invalid_address_report-\<date\>.csv</code>
+  * Output filename for option 4 and option 5: <code>labels-onfleet-export_\<date\>.csv</code>
+### General Flow
+  * There will be prompt to input value for which option to execute
+  * Option 1 will create tasks
+  * Option 2 will verify the names of pending routes
+  * Option 3 will reassign routes to appropriate drivers in order of delivery time
+  * Option 4 will update tasks based on information provided from their route names and produce a csv file to be used for creating delivery labels
+  * Option 5 will execute options 3 and 4
+### Flow for Option 1 - Creating Tasks
+  1. Pertinent order information is retrieved from <code>orders.csv</code>
+  2. Tasks will be created for Onfleet in batches of 400
+  3. Response will be received in regards to task creation for each batch
+      * Orders with invalid phone numbers will be recreated using the phone number <code>800555\<date\></code>
+      * Orders with invalid addresses will not be created and be added to the exceptions report
+  4. Orders that were not created will be put in generated file <code>onfleet-exceptions-report_\<date\>.csv</code>
+### Flow for Option 2 - Verify Route Names
+  1. s
