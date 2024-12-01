@@ -9,4 +9,5 @@ Used to delete tasks using Onfleet's API
   * Input filename: <code>remove_orders.csv</code>
     * shortid
 ### Flow
-  1. 
+  1. IDs of tasks will be fetched using the short IDs
+  2. Fetched IDs will be used to delete tasks
