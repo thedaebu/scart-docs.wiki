@@ -1,6 +1,8 @@
 <a href="python-scripts">Back</a>
 ### Description
 Used to interact with Onfleet's API for creating tasks, verifying route names, reassigning routes, and updating tasks.
+### Script Filename
+<code>onfleet_api_\<version number\>.py</code>
 ### Python Dependencies Needed
   * Requests
 ### CSV Files
@@ -22,6 +24,9 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
     * zip
   * Output exceptions filename for option 1: <code>onfleet-exceptions-report_\<date\>.csv</code>
   * Output filename for option 4 and option 5: <code>labels-onfleet-export_\<date\>.csv</code>
+### Driver Initials
+  * At the top of the Python script file, there is an <code>INITIALS</code> variable that contains a dictionary that consists of the names and initials of the drivers
+  * The contents of the dictionary can be adjusted according to the current list of drivers
 ### General Flow
   * There will be prompt to input value for which option to execute
   * Option 1 will create tasks
@@ -37,4 +42,8 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
       * Orders with invalid addresses will not be created and be added to the exceptions report
   4. Orders that were not created will be put in generated file <code>onfleet-exceptions-report_\<date\>.csv</code>
 ### Flow for Option 2 - Verify Route Names
-  1. s
+  1. Console will ask for input for the month, day, and year for the date range to be checked
+  2. Routes will be fetched according to the date range
+  3. Route names will be verified and routes with errors in names will be logged to the console
+      * Not enough parts in the name separated by <code>_</code>
+      * Driver name that is not present in the <code>INITIALS</code> dictionary
