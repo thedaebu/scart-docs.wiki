@@ -4,7 +4,7 @@ Used to delete tasks using Onfleet's API
 ### Script Filename
 <code>onfleet_task_deleter_\<version number\>.py</code>
 ### Python Dependencies Needed
-  * Requests
+  * requests
 ### CSV Files
   * Input filename: <code>remove_orders.csv</code>
     * shortid
