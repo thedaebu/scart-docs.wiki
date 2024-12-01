@@ -28,7 +28,7 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
   * At the top of the Python script file, there is an <code>INITIALS</code> variable that contains a dictionary that consists of the names and initials of the drivers
   * Contents of the dictionary can be adjusted according to the current list of drivers
 ### General Flow
-  * There will be prompt to input value for which option to execute
+  * Prompt will be given in console to input value for which option to execute
   * Option 1 will create tasks
   * Option 2 will verify the names of pending routes
   * Option 3 will reassign routes to appropriate drivers in order of delivery time
