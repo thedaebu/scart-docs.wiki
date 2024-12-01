@@ -25,9 +25,9 @@ Used to create labels for Trident and reproduce labels for UPS and Axle
     * Output totals filename: <code>axle_totals_report.csv</code>
     * Output exception report filename: <code>axle_exception_report.csv</code>
 ### General Flow
-  1. Create Trident labels
-  2. Reproduce UPS labels
-  3. Reproduce Axle labels 
+  * Create Trident labels
+  * Reproduce UPS labels
+  * Reproduce Axle labels 
 ### Create Trident labels
   1. 
 ### Reproduce UPS labels
