@@ -4,7 +4,7 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
 ### Script Filename
 <code>onfleet_api_\<version number\>.py</code>
 ### Python Dependencies Needed
-  * Requests
+  * requests
 ### CSV Files
   * Input filename for option 1: <code>orders.csv</code>
     * address
