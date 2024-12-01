@@ -4,7 +4,7 @@ Used to verify addresses and cache address information based on their validity
 ### Script Filename
 <code>address_validator_\<version number\>.py</code>
 ### Python Dependencies Needed
-  * Requests
+  * requests
 ### CSV Files
   * Input filename: <code>addresses.csv</code>
     * address
