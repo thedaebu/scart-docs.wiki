@@ -49,7 +49,7 @@ Used to create labels for Trident and reproduce labels for UPS and Axle
   7. CSV file of exceptions found for labels without corresponding order data will be produced named <code>ups_exception_report.csv</code>
   8. Script will move on to Axle labels
 ### Reproduce Axle labels
-  1. 1. Script will look check to see if <code>axle.pdf</code> is present in the same directory and if the file is not present, then the script will end
+  1. Script will look check to see if <code>axle.pdf</code> is present in the same directory and if the file is not present, then the script will end
   2. Prompt will be given in console to input sorting option for labels
       * Option 1 will sort first by whether master config is M1, then by whether master config is M1a, then by default sorting
       * Option 2 will sort by default sorting, which is by master config, then by delivery company id, then by route id, then by route 
