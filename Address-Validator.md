@@ -5,7 +5,7 @@ Used to verify addresses and cache address information based on their validity
 <code>address_validator_\<version number\>.py</code>
 ### Python Dependencies Needed
   * requests
-### CSV Files
+### Files
   * Input filename: <code>addresses.csv</code>
     * address
     * address 2
