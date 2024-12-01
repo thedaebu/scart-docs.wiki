@@ -1,6 +1,6 @@
 <a href="python-scripts">Back</a>
 ### Description
-Used to verify addresses and cache address information based on their validity.
+Used to verify addresses and cache address information based on their validity
 ### Script Filename
 <code>address_validator_\<version number\>.py</code>
 ### Python Dependencies Needed
