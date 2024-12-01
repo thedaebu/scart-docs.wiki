@@ -1,6 +1,6 @@
 <a href="python-scripts">Back</a>
 ### Description
-Used to interact with Onfleet's API for creating tasks, verifying route names, reassigning routes, and updating tasks.
+Used to interact with Onfleet's API for creating tasks, verifying route names, reassigning routes, and updating tasks
 ### Script Filename
 <code>onfleet_api_\<version number\>.py</code>
 ### Python Dependencies Needed
@@ -26,7 +26,7 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
   * Output filename for option 4 and option 5: <code>labels-onfleet-export_\<date\>.csv</code>
 ### Driver Initials
   * At the top of the Python script file, there is an <code>INITIALS</code> variable that contains a dictionary that consists of the names and initials of the drivers
-  * The contents of the dictionary can be adjusted according to the current list of drivers
+  * Contents of the dictionary can be adjusted according to the current list of drivers
 ### General Flow
   * There will be prompt to input value for which option to execute
   * Option 1 will create tasks
@@ -57,7 +57,7 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
   1. Console will ask for input for the month, day, and year for the date range to be checked
   2. Routes that are pending and already assigned will be fetched according to the date range
   3. All the tasks associated with each route will have their start time and end time updated according to the route name
-  4. A CSV file used for creating labels will be produced from the tasks data named <code>labels-onfleet-export_\<date\>.csv</code>
+  4. CSV file used for creating labels will be produced from the tasks data named <code>labels-onfleet-export_\<date\>.csv</code>
 ### Flow for Option 5 - Options 3 and 4
   1. Console will ask for input for the month, day, and year for the date range to be checked
   2. Routes that are pending and already assigned will be fetched according to the date range
@@ -65,4 +65,4 @@ Used to interact with Onfleet's API for creating tasks, verifying route names, r
   4. All routes will be reassigned to the drivers in order from earliest start time to latest start time
       * Routes that have invalid names will not be reassigned and will be logged to the console
   5. All the tasks associated with each route will have their start time and end time updated according to the route name
-  6. A CSV file used for creating labels will be produced from the tasks data named <code>labels-onfleet-export_\<date\>.csv</code>
+  6. CSV file used for creating labels will be produced from the tasks data named <code>labels-onfleet-export_\<date\>.csv</code>
