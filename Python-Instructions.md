@@ -13,7 +13,7 @@
   1. Run command: <code>pyenv install \<version\></code>
       * Installs specific python version
       * Replace <code>\<version\></code> with number; recommend 3.11 if not already installed
-  2. Run command: pyenv global <version>
+  2. Run command: <code>pyenv global \<version\></code>
       * Sets machine’s global python version to said version
       * Replace <code>\<version\></code> with python version; recommend 3.11
 ### Installing Packages
